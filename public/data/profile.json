@@ -1,0 +1,39 @@
+{
+    "name": "Pattarapong Surod",
+
+    "profilePictureUrl": "images/pictures/profile-picture.jpg",
+    "resumePdfUrl": "",
+
+    "statusCircleVisible": true,
+    "statusCircleVariant": "available",
+    "statusCircleHoverMessage": "status_message_available_for_freelance",
+
+    "locales": {
+        "en": {
+            "localized_name": "Pattarapong Surod",
+            "localized_name_stylized": " [[Pattarapong {{Surod}}]]",
+            "status_message_available_for_freelance": "Available!",
+            "roles": [
+                "KMUTNB Student",
+                "Enet-C",
+                "Electronic Engineering Technologist",
+                "UX UI Design"
+            ],
+            "name_pronunciation_ipa": "/Pat-ta-ra-pong Su-rod/",
+            "name_pronunciation_audio_url": "audio/english-name-pronunciation.mp3"
+        },
+        "th": {
+            "localized_name": "ภัทรพงศ์ สุรอด",
+            "localized_name_stylized": "ภัทรพงศ์ {{สุรอด}}",
+            "status_message_available_for_freelance": "ว่าง!",
+            "roles": [
+                "เทคโนโลยีพระจอมเกล้าพระนครเหนือ",
+                "Enet-C",
+                "เทคโนโลยีวิศวกรรมอิเล็กทรอนิกส์",
+                "ออกแบบ UX UI"
+            ],
+            "name_pronunciation_ipa": "/Pat-ta-ra-pong Su-rod/",
+            "name_pronunciation_audio_url": "audio/Thai-name-pronunciation.mp3"
+        }
+    }
+}

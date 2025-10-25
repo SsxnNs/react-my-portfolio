@@ -1,0 +1,95 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Awards",
+                "title_short_nav": "Achievements",
+                "title_long_prefix": "Here are my",
+                "title_long": "Career {{Achievements}}"
+            },
+            "th": {
+                "title_short": "รางวัล",
+                "title_short_nav": "ความสำเร็จ",
+                "title_long_prefix": "นี่คือ",
+                "title_long": "ความ {{สำเร็จ}} ของฉัน"
+            }
+        }
+    },
+
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleCards",
+            "locales": {
+                "en": { "title": "Certifications" },
+                "th": { "title": "การรับรอง" }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "",
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": { "bg": "#47A248", "fill": "#EEE" },
+                    "date": { "year": 2025, "month": 9 },
+                    "link": { "href": "https://www.mongodb.com/", "tooltipString": "see_certification" },
+                    "locales": {
+                        "en": {
+                            "title": "{{MongoDB}} University",
+                            "text": "MongoDB Certified Developer"
+                        },
+                        "th": {
+                            "title": "{{MongoDB}} University",
+                            "text": "นักพัฒนา MongoDB ที่ได้รับการรับรอง"
+                        }
+                    }
+                }
+            ]
+        },
+
+        {
+            "id": 2,
+            "component": "ArticleThread",
+            "locales": {
+                "en": { "title": "Awards" },
+                "th": { "title": "รางวัลและความสำเร็จ" }
+            },
+            "settings": {
+                "max_rows_collapse_threshold": 4,
+                "order_items_by": "date",
+                "order_items_sort": "desc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "date": { "now": true },
+                    "preview": {
+                        "links": [],
+                        "screenshots": [],
+                        "screenshotsAspectRatio": "",
+                        "youtubeVideo": ""
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "",
+                            "province": "",
+                            "country": "",
+                            "institution": "",
+                            "text": ""
+                        },
+                        "th": {
+                            "title": "",
+                            "province": "",
+                            "country": "",
+                            "institution": "",
+                            "text": ""
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
