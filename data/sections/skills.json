@@ -1,0 +1,192 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Skills",
+        "title_short_nav": "Skills",
+        "title_long_prefix": "Explore",
+        "title_long": "My {{Skill Set}}"
+      },
+      "th": {
+        "title_short": "ทักษะ",
+        "title_short_nav": "ทักษะ",
+        "title_long_prefix": "สำรวจ",
+        "title_long": "ทักษะของฉัน: {{Skill Set}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleCards",
+      "locales": {},
+      "settings": {
+        "order_items_by": "id",
+        "order_items_sort": "asc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "",
+          "faIcon": "fa-solid fa-table-columns",
+          "faIconColors": {"bg": "", "fill": ""},
+          "date": {"year": null, "month": null},
+          "link": {"href": "", "tooltipString": ""},
+          "locales": {
+            "en": {
+              "title": "{{Website}} design",
+              "text": "I can bring your best ideas into life and make them a reality!"
+            },
+            "th": {
+              "title": "ออกแบบเว็บไซต์ {{Website}}",
+              "text": "ฉันสามารถเปลี่ยนไอเดียที่ดีที่สุดของคุณให้กลายเป็นความจริงได้!"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "",
+          "faIcon": "fa-solid fa-database",
+          "faIconColors": {"bg": "", "fill": ""},
+          "date": {"year": null, "month": null},
+          "link": {"href": "", "tooltipString": ""},
+          "locales": {
+            "en": {
+              "title": "{{Database}} management",
+              "text": "I can handle your data effectively and efficiently!"
+            },
+            "th": {
+              "title": "จัดการฐานข้อมูล {{Database}}",
+              "text": "ฉันสามารถจัดการข้อมูลของคุณได้อย่างมีประสิทธิภาพและแม่นยำ!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "ArticleSkills",
+      "locales": {
+        "en": {"title": "Backend Stack"},
+        "th": {"title": "เทคโนโลยีฝั่งเซิร์ฟเวอร์"}
+      },
+      "settings": {
+        "max_items_per_row": 3,
+        "max_rows_collapse_threshold": 6,
+        "order_items_by": "percentage",
+        "order_items_sort": "desc",
+        "round_icons": false
+      },
+        "items": [
+        {
+            "id": 1,
+            "img": "",
+            "faIcon": "fa-brands fa-node-js",
+            "faIconColors": {"bg": "", "fill": "#339933"},
+            "date": {"year": 2019, "month": 3},
+            "percentage": 45,
+            "locales": {
+            "en": {"title": "Node.js", "text": "Building scalable backend services with Node.js.", "level": ""},
+            "th": {"title": "Node.js", "text": "พัฒนา Backend ที่ขยายได้ด้วย Node.js", "level": ""}
+            }
+        },
+        {
+            "id": 2,
+            "img": "",
+            "faIcon": "fa-brands fa-html5",
+            "faIconColors": {"bg": "", "fill": "#E34F26"},
+            "date": {"year": 2019, "month": 5},
+            "percentage": 60,
+            "locales": {
+            "en": {"title": "HTML 5", "text": "Creating well-structured and semantic web pages.", "level": ""},
+            "th": {"title": "HTML 5", "text": "สร้างหน้าเว็บที่มีโครงสร้างดีและสวยงาม", "level": ""}
+            }
+        },
+        {
+            "id": 3,
+            "img": "",
+            "faIcon": "fa-brands fa-js",
+            "faIconColors": {"bg": "", "fill": "#F7DF1E"},
+            "date": {"year": 2020, "month": 2},
+            "percentage": 40,
+            "locales": {
+            "en": {"title": "JavaScript", "text": "Adding interactivity and logic to web applications.", "level": ""},
+            "th": {"title": "JavaScript", "text": "เพิ่มการโต้ตอบและตรรกะให้เว็บแอปพลิเคชัน", "level": ""}
+            }
+        },
+        {
+            "id": 4,
+            "img": "",
+            "faIcon": "fa-brands fa-python",
+            "faIconColors": {"bg": "", "fill": "#306998"},
+            "date": {"year": 2021, "month": 6},
+            "percentage": 68,
+            "locales": {
+            "en": {"title": "Python", "text": "Used for automation, data analysis, and AI projects.", "level": ""},
+            "th": {"title": "Python", "text": "ใช้สำหรับอัตโนมัติ วิเคราะห์ข้อมูล และโครงการ AI", "level": ""}
+            }
+        },
+        {
+            "id": 5,
+            "img": "",
+            "faIcon": "fa-brands fa-java",
+            "faIconColors": {"bg": "", "fill": "#007396"},
+            "date": {"year": 2021, "month": 10},
+            "percentage": 65,
+            "locales": {
+            "en": {"title": "Java", "text": "Strong foundation in object-oriented programming.", "level": ""},
+            "th": {"title": "Java", "text": "มีพื้นฐานแน่นในด้านการเขียนโปรแกรมเชิงวัตถุ", "level": ""}
+            }
+        },
+        {
+            "id": 6,
+            "img": "",
+            "faIcon": "fa-brands fa-php",
+            "faIconColors": {"bg": "", "fill": "#4F5B93"},
+            "date": {"year": 2022, "month": 3},
+            "percentage": 50,
+            "locales": {
+            "en": {"title": "PHP", "text": "Developing dynamic websites and backend APIs.", "level": ""},
+            "th": {"title": "PHP", "text": "พัฒนาเว็บไซต์ไดนามิกและระบบ Backend API", "level": ""}
+            }
+        },
+        {
+            "id": 7,
+            "img": "",
+            "faIcon": "fa-brands fa-git",
+            "faIconColors": {"bg": "", "fill": "#F05032"},
+            "date": {"year": 2022, "month": 7},
+            "percentage": 67,
+            "locales": {
+            "en": {"title": "Git", "text": "Experienced with version control and teamwork.", "level": ""},
+            "th": {"title": "Git", "text": "เชี่ยวชาญด้านการควบคุมเวอร์ชันและทำงานเป็นทีม", "level": ""}
+            }
+        },
+        {
+            "id": 8,
+            "img": "",
+            "faIcon": "fa-brands fa-linux",
+            "faIconColors": {"bg": "", "fill": "#000000"},
+            "date": {"year": 2023, "month": 1},
+            "percentage": 45,
+            "locales": {
+            "en": {"title": "Linux", "text": "Familiar with terminal and server management.", "level": ""},
+            "th": {"title": "Linux", "text": "คุ้นเคยกับการใช้เทอร์มินัลและจัดการเซิร์ฟเวอร์", "level": ""}
+            }
+        },
+        {
+            "id": 9,
+            "img": "",
+            "faIcon": "fa-brands fa-css3-alt",
+            "faIconColors": {"bg": "", "fill": "#1572B6"},
+            "date": {"year": 2023, "month": 4},
+            "percentage": 55,
+            "locales": {
+            "en": {"title": "CSS 3", "text": "Designing responsive and elegant layouts.", "level": ""},
+            "th": {"title": "CSS 3", "text": "ออกแบบเว็บให้สวยงามและรองรับทุกขนาดหน้าจอ", "level": ""}
+            }
+        }
+        ]
+    }
+  ]
+}

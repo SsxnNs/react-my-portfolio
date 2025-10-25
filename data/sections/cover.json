@@ -1,0 +1,165 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Welcome!",
+                "title_short_nav": "About me",
+                "title_long_prefix": "Hello...",
+                "title_long": "I'm {{Pattarapong Surod!}}"
+            },
+            "th": {
+                "title_short": "ยินดีต้อนรับ!",
+                "title_short_nav": "เกี่ยวกับฉัน",
+                "title_long_prefix": "สวัสดี...",
+                "title_long": "ฉันคือ {{ภัทรพงศ์ สุรอด!}}"
+            }
+        }
+    },
+
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleInlineList",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "display_as_list_if_width_is_lower_than": 380
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "label": "king mongkut's university of technology north bangkok – KMUTNB",
+                    "link": {"href": "https://www.kmutnb.ac.th/", "tooltipString": ""},
+                    "faIcon": "pi pi-map-marker"
+                },
+                {
+                    "id": 2,
+                    "label": "sunsurod@gmail.com",
+                    "link": {"href": "mailto:sunsurod@gmail.com", "tooltipString": "email_me"},
+                    "faIcon": "fa-regular fa-envelope"
+                },
+                {
+                    "id": 3,
+                    "label": "@SsxnNs",
+                    "link": {"href": "https://github.com/SsxnNs", "tooltipString": "see_on_github"},
+                    "faIcon": "fa-brands fa-github"
+                }
+            ]
+        },
+
+        {
+            "id": 2,
+            "component": "ArticleText",
+            "locales": {
+                "en": {"title": "{{A little bit}} about me..."},
+                "th": {"title": "{{เล็กน้อย}} เกี่ยวกับฉัน..."}
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/pictures/about-texts-image-1.png",
+                    "faIcon": "",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "text": "<p>I am a student with a strong passion for {{electronics}}, automation, and modern digital technologies. With a solid foundation in mathematics and electrical engineering, I can apply my knowledge to solve practical technical problems effectively.</p><p>I enjoy exploring new fields, especially [[IoT]] and embedded systems, which bridge the digital world with industrial applications in smart and innovative ways. I am also capable of designing and developing efficient solutions for real-world use cases.</p><p>I am a team-oriented, responsible, and self-driven individual who continuously seeks to improve and grow in the fields of engineering and technology.</p><p>I look forward to collaborating and exchanging knowledge with you [[soon!]]</p>"
+                        },
+                        "th": {
+                            "text": "<p><p>ผมเป็นนักศึกษาที่มีความสนใจอย่างมากในด้าน {{อิเล็กทรอนิกส์}}, ระบบควบคุมอัตโนมัติ และเทคโนโลยีดิจิทัลยุคใหม่มีพื้นฐานทางคณิตศาสตร์และไฟฟ้าที่มั่นคง สามารถนำความรู้มาประยุกต์ใช้ในการแก้ปัญหาเชิงเทคนิคได้จริง</p><p>ผมชอบการเรียนรู้สิ่งใหม่ ๆ โดยเฉพาะด้าน [[IoT]] และระบบสมองกลฝังตัว (Embedded Systems) ซึ่งสามารถเชื่อมโยงโลกดิจิทัลเข้ากับงานอุตสาหกรรมได้อย่างชาญฉลาด นอกจากนี้ยังสามารถออกแบบและพัฒนาโซลูชันที่ตอบโจทย์การใช้งานจริงได้อย่างมีประสิทธิภาพ</p><p>ผมเป็นคนทำงานเป็นทีมได้ดี มีความรับผิดชอบสูง และมุ่งมั่นที่จะพัฒนาตนเองอย่างต่อเนื่องเพื่อเติบโตในสายอาชีพด้านวิศวกรรมและเทคโนโลยีในอนาคต</p><p>ผมหวังว่าจะได้ร่วมงานและแลกเปลี่ยนความรู้กับคุณ [[ในเร็ว ๆ นี้!]]</p>"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "component": "ArticleInfoList",
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "locales": {
+                "en": {"title": "Personal {{interests}}"},
+                "th": {"title": "{{สิ่งที่สนใจ}} ส่วนตัว"}
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "faIcon": "fa-solid fa-video",
+                    "locales": {
+                        "en": {
+                            "title": "{{AI}} video editing",
+                            "text": "Learning to use AI tools to enhance my videos."
+                        },
+                        "th": {
+                            "title": "การตัดต่อวิดีโอด้วย {{AI}}",
+                            "text": "กำลังเรียนรู้การใช้เครื่องมือ AI เพื่อปรับปรุงวิดีโอของฉัน"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "faIcon": "fa-solid fa-music",
+                    "locales": {
+                        "en": {
+                            "title": "Playing {{Piano}}",
+                            "text": "Practicing piano and exploring different music styles."
+                        },
+                        "th": {
+                            "title": "การเล่น {{เปียโน}}",
+                            "text": "ฝึกเล่นเปียโนและสำรวจแนวดนตรีต่าง ๆ"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "faIcon": "fa-solid fa-coins",
+                    "locales": {
+                        "en": {
+                            "title": "{{Investing}} & Finance",
+                            "text": "Learning the basics of stocks and personal finance."
+                        },
+                        "th": {
+                            "title": "{{การลงทุน}} และการเงิน",
+                            "text": "เรียนรู้พื้นฐานของหุ้นและการจัดการการเงินส่วนบุคคล"
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "faIcon": "fa-solid fa-microchip",
+                    "locales": {
+                        "en": {
+                            "title": "{{Technology}} & Innovation",
+                            "text": "Exploring new technologies and trends."
+                        },
+                        "th": {
+                            "title": "{{เทคโนโลยี}} และนวัตกรรม",
+                            "text": "สำรวจเทคโนโลยีและแนวโน้มใหม่ ๆ"
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "faIcon": "fa-solid fa-globe",
+                    "locales": {
+                        "en": {
+                            "title": "{{Politics}} & Global Issues",
+                            "text": "Following world affairs and political trends."
+                        },
+                        "th": {
+                            "title": "{{การเมือง}} และประเด็นโลก",
+                            "text": "ติดตามเหตุการณ์โลกและแนวโน้มทางการเมือง"
+                        }
+                    }
+                }
+            ]
+
+        }
+    ]
+}

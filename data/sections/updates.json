@@ -1,0 +1,203 @@
+{
+    "title": {
+        "locales": {
+            "en": {
+                "title_short": "Life recently",
+                "title_short_nav": "Updates",
+                "title_long_prefix": "Take a look at my",
+                "title_long": "Recent {{Updates}}"
+            },
+            "th": {
+                "title_short": "ชีวิตเมื่อเร็วๆ นี้",
+                "title_short_nav": "อัปเดต",
+                "title_long_prefix": "มาดู",
+                "title_long": "{{อัปเดต}} ล่าสุด"
+            }
+        }
+    },
+
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleFacts",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": null,
+                    "faIcon": "fa-solid fa-video",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "01",
+                            "text": "AI Videos Created"
+                        },
+                        "th": {
+                            "title": "01",
+                            "text": "วิดีโอ AI ที่สร้างแล้ว"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": null,
+                    "faIcon": "fa-solid fa-star",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "1+",
+                            "text": "Stars on GitHub"
+                        },
+                        "th": {
+                            "title": "1+",
+                            "text": "ดาวบน GitHub"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": null,
+                    "faIcon": "fa-solid fa-globe",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "1",
+                            "text": "Countries visited"
+                        },
+                        "th": {
+                            "title": "1",
+                            "text": "ประเทศที่เคยไป"
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "img": null,
+                    "faIcon": "fa-solid fa-diagram-project",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "2",
+                            "text": "Open-source projects"
+                        },
+                        "th": {
+                            "title": "2",
+                            "text": "โปรเจกต์โอเพนซอร์ส"
+                        }
+                    }
+                },
+                {
+                    "id": 5,
+                    "img": null,
+                    "faIcon": "fa-solid fa-coffee",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "100+",
+                            "text": "Coffees consumed"
+                        },
+                        "th": {
+                            "title": "100+",
+                            "text": "จำนวนกาแฟที่ดื่ม"
+                        }
+                    }
+                },
+                {
+                    "id": 6,
+                    "img": null,
+                    "faIcon": "fa-solid fa-laptop-code",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "1,000+",
+                            "text": "Lines of code written"
+                        },
+                        "th": {
+                            "title": "1,000+",
+                            "text": "บรรทัดของโค้ด"
+                        }
+                    }
+                },
+                {
+                    "id": 7,
+                    "img": null,
+                    "faIcon": "fa-solid fa-brain",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "Infinite",
+                            "text": "Passion for learning"
+                        },
+                        "th": {
+                            "title": "ไม่มีที่สิ้นสุด",
+                            "text": "ความหลงใหลในการเรียนรู้"
+                        }
+                    }
+                },
+                {
+                    "id": 8,
+                    "img": null,
+                    "faIcon": "fa-solid fa-coins",
+                    "faIconColors": {"bg": "", "fill": ""},
+                    "locales": {
+                        "en": {
+                            "title": "6+ months",
+                            "text": "Investing in stocks via DCA"
+                        },
+                        "th": {
+                            "title": "6+ เดือน",
+                            "text": "ลงทุนในหุ้นแบบ DCA"
+                        }
+                    }
+                }
+            ]
+
+        },
+
+        {
+        "id": 2,
+        "component": "ArticleThread",
+        "locales": {
+            "en": { "title": "Quick {{Facts}}" },
+            "th": { "title": "{{ข้อเท็จ}} จริงด่วน" }
+        },
+        "settings": {
+            "max_rows_collapse_threshold": 3,
+            "order_items_by": "dateStart",
+            "order_items_sort": "desc"
+        },
+        "items": [
+            {
+                "id": 1,
+                "date": {"year": 2025, "month": 10},
+                "preview": {
+                    "links": [],
+                    "screenshots": [],
+                    "screenshotsAspectRatio": "",
+                    "youtubeVideo": ""
+                },
+                "locales": {
+                    "en": {
+                        "title": "Internship at {{Tokio Marine Insurance}}",
+                        "province": "Bangkok",
+                        "country": "Thailand",
+                        "institution": "Tokio Marine Insurance",
+                        "text": "I will start my internship next month as a Software Tester in the Business Analysis team. Looking forward to gaining hands-on experience in testing processes and contributing to real projects in a professional environment."
+                    },
+                    "th": {
+                        "title": "ฝึกงานกับ {{โตเกียวมารีนประกันภัย}}",
+                        "province": "กรุงเทพมหานคร",
+                        "country": "ประเทศไทย",
+                        "institution": "โตเกียวมารีนประกันภัย",
+                        "text": "ฉันจะเริ่มฝึกงานเดือนหน้าในตำแหน่ง Software Tester ของทีม Business Analysis ตั้งตารอที่จะได้เรียนรู้กระบวนการทดสอบแบบจริงจังและมีส่วนร่วมกับโปรเจกต์จริงในสภาพแวดล้อมการทำงานมืออาชีพ"
+                    }
+                }
+            }
+        ]
+        }
+    ]
+}
